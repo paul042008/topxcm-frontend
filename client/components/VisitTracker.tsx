@@ -1,7 +1,7 @@
 import { useEffect } from "react";
 import { useLocation } from "react-router-dom";
 
-const API = "https://topxcm-backend-1-awps.onrender.com";
+const API = "https://topxcm-api.iziogoeshter.workers.dev";
 
 export default function VisitTracker() {
   const location = useLocation();

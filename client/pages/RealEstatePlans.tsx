@@ -6,7 +6,7 @@ import { useNavigate } from "react-router-dom";
 import { useCategoryText } from "../hooks/useCategoryText";
 import { optimizeCloudinaryUrl } from "../utils/cloudinary";
 
-const API = "https://topxcm-backend-1-awps.onrender.com";
+const API = "https://topxcm-api.iziogoeshter.workers.dev";
 
 interface PropertyImage {
   id?: string;

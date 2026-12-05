@@ -28,7 +28,7 @@ interface Album {
   isSingle?: boolean;
 }
 
-const API = "https://topxcm-backend-1-awps.onrender.com";
+const API = "https://topxcm-api.iziogoeshter.workers.dev";
 
 // ─── HERO LIGHTBOX (with zoom + pan, no extra_text) ──────────────────────
 
